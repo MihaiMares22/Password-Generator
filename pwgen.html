@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <![endif]-->
+<!--oninput="this.value = Math.abs(this.value)"-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Password Generator</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="pwgen.css">
+    </head>
+    <body>
+        <div>
+            <h1>Generate a</h1>
+            <h1 class="greentext">random password</h1>
+            <h1 class="slimtext">Never use an insecure password again.</h1>
+            <br>
+            <p>Choose password length(max 20 chars):</p>
+            <div>
+                <input type="number" min="1" max="20" id="userPassLength">
+                <button class="options" id="numbers" value="true">Use numbers</button>
+                <button class="options" id="symbols" value="true">Use symbols</button>
+            </div>
+            <br>
+            <button id="passwordGeneratorBtn">Generate passwords</button>
+            <div id="passwordsContainer">
+                <!--<div class="box" id="firstPassword"></div>
+                <div class="box" id="secondPassword"></div>-->
+                <button class="box" id="firstPassword"></button>
+                <button class="box" id="secondPassword"></button>
+            </div>
+            <script src="pwgen.js" async defer></script>
+        </div>
+    </body>
+</html>
